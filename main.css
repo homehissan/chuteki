@@ -1,0 +1,886 @@
+body {
+	overflow-x:hidden;
+	padding: 0;
+	margin: 0;
+	background: #f9f6ef;
+	font-family: "trebuchet ms,helvetica,sans-serif";
+	font-size: 16px;
+	text-shadow: none;
+}
+
+/*-------- TOP OF THE BOBDY SECTION------------------------------------*/
+.top{
+	width:100%;
+	height: 40px;
+	background:#142b47;
+	overflow:auto;	
+}
+.top ul{
+	margin:0px;
+	padding:0px;
+	list-style:none;
+	line-height:40px;
+}
+.top li{
+	float:left;
+	padding:0px;
+	margin-left:0px;
+	
+}
+.top ul li a{
+	background:#142b47;
+	text-decoration:none;
+	width:80px;
+	display:block;
+	text-align:left;
+	color:#f2f2f2;
+	font-size:13px;
+	font-family:sans-serif;
+
+
+}
+.top li a:hover {
+	color:red;
+	font-size:15px;
+}
+.search-form {
+	margin-top:6px;
+	float: right;
+	margin-right: 6px;
+	margin-bottom:5px;
+
+}
+input[type=text] {
+	padding:5px;
+	border:none;
+	font-size:12px;
+	font-family: sans-serif;
+	border-radius:50px;
+}
+button{
+	float:right;
+	background:orange;
+	color:white;
+	border-radius:50px;
+	cursor:pointer;
+	position:relative;
+	padding:4px;
+	font-family:sans-serif;
+	border:none;
+	font-size:14px;   
+}
+
+
+
+
+/*--- navigation bar ---*/
+.navbar {
+	height: 69px;
+	background-color:#fff;
+	
+}
+.navbar-nav{
+	text-align: center;
+}
+.navbar-toggler-icon{
+	position: relative;
+    float: right;
+    padding: 9px 10px;
+}
+.navbar-collapse{
+	
+	justify-content: center;
+}
+.navbar-collapse ul {
+	background-color:#fff;
+	line-height: 40px;
+	
+}
+.navbar-brand {
+	
+	cursor: pointer;
+	padding-bottom:1.5px;
+	
+	
+}
+.nav-link {
+	
+	margin-right: 1em !important;
+	margin-bottom:1px;
+	font-size:19px;
+	margin-right:2px;
+	
+}
+.nav-link:hover {
+	background-color:red;
+	opacity: 0.5;
+}
+.nav-link.active{
+	color:purple; !important;
+}
+
+ul{
+	list-style:none;
+	position: absolute;
+    border-radius: 10px;
+    padding: 6px 0;
+    background: dark;
+	
+}
+ul li ul li {
+	display:none;
+	text-align: left;
+	content:"\f105";
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:18px;
+	position:static;
+	right:6px;   
+	top:10px;
+	
+}
+
+ul li:hover ul li{
+	display: block;
+	background:#002147;
+	box-shadow: 0 0 2px rgba(0,0,0,.4);
+	color:white;
+	line-height: 50px;
+	opacity:0.8 ;
+
+
+}
+	
+ul li:hover ul li a{
+	display: block;
+	box-shadow: 0 0 2px rgba(0,0,2,.4);
+	color:white;
+	padding:10px;
+	
+	
+}
+ul li ul li a:hover {
+	color:gold;
+	background-color:#002147;
+	
+}
+
+/*------------------------------------------social media icon styled here----------------------*/
+.smed i{
+	color:#28559A;
+	font-size:30px;
+	margin:5px;
+	padding-right:0px;
+}
+.smed i:hover{
+	color:#E42C6A;
+	transform: rotate(340deg);
+	
+}
+
+.smedbelow i{
+	color:#28559A;
+	font-size:50px;
+	padding-top:0px;
+	margin:20px;
+	
+}
+.smedbelow i:hover{
+	color:#E42C6A;
+	transform: rotate(340deg);
+}
+
+
+
+/*--- header ---*/
+/*--- slider---*/
+
+.carousel-item {
+	height:67vh;
+	width:100%;
+	background-position:center;
+}
+.carousel-caption{
+	color:white;
+	text-align: left;
+	padding-bottom:35px;
+	margin-left:0px;
+	font-family:adobe gothic;
+}
+.carousel-caption h1,h2{
+	font-size: 35px;
+	font-weight: bold;
+	text-shadow: 0px	8px 8px	green;
+}
+
+.carousel-indicators .active{
+	background-color:blue;
+}
+
+.btn{
+	background-color:#000066;
+}
+.slide-wrapper{
+		margin-top:0%;
+	}
+
+/*-------------------------------------------------------covid19 image background----------------------------------------------------*/
+.covid19{
+	height:230px;
+}
+
+/*---------------------------------------------------BOX LA EVENT HAPA-------------------------------------------*/
+
+.event{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    font-size:30px;
+}
+
+.blink {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+.bar{
+	color:white;
+	font-weight:600;
+	font-size:20px;
+	border-radius: 8px;
+	
+}
+
+
+.box{
+	width:20%;
+	float:left;
+	margin:0px 2px;
+	background-color:blue;
+	padding:0px;
+	border-radius:8px;
+	box-shadow: 0 5px 5px rgba(0,0,0,0.15);
+}
+
+/*---------------------------------------------------BOX LA EVENT HAPA-------------------------------------------*/
+
+
+.description {
+	left: 50%;
+	position: absolute;
+	top: 45%;
+	transform: translate(-50%, -55%);
+	text-align: center;
+}
+
+.description h1 {
+	color: #6ab446;
+}
+
+.description p {
+	color: #fff;
+	font-size: 1.3rem;
+	line-height: 1.5;
+}
+
+.description button {
+	border: 1px solid #6ab446;
+	background: #6ab446;
+	border-radius: 0;
+	color: #fff;
+}
+
+.description button:hover {
+	border: 1px solid #fff;
+	background: #fff;
+	color: #000;
+}
+
+/*--- --------------------------------------------------feature section------------------------------------- ---*/
+
+.features {
+	border-radius: 0;
+	padding: 5px;
+	position: relative;
+	margin-top: 0px;
+    margin-bottom: 0px;
+ ```margin-left: 5%;
+   
+}
+
+.feature-title {
+	color: #000066;
+	font-size: 1.3rem;
+	font-weight: 700;
+	margin-bottom: 20px;
+	text-transform:none;
+	text-decoration:blink;
+	
+}
+
+.features img {
+	-webkit-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+	-moz-box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+	box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+	margin-bottom: 16px;
+}
+
+.features .form-control,
+.features input {
+	border-radius: 0;
+}
+
+.features .btn {
+	background-color: #589b37;
+	border: 1px solid #589b37;
+	color: #fff;
+	margin-top: 20px;
+}
+
+.features .btn:hover {
+	background-color: #333;
+	border: 1px solid #333;
+	margin-top:0px;
+}
+
+/*--- ----------------bootstrap card starts here ----------------------*/
+#team img{
+	margin-top:0px;
+	
+	height:250px;
+	width:320px;
+}
+#team p{
+	font-weight:500;
+}
+#team .card{
+	
+}
+
+/*-------------------------- the footer section stars here ---------------------*/
+
+/*--- footer  ---*/
+
+.footer-top-area  {
+	background-color: #002147;
+	color: #ffffff;
+	padding: 20px 0 10px;
+	height: 100%;
+}
+
+.footer-copyright {
+	color: #ffffff;
+	padding: 1px 0;
+}
+}
+
+.footer-top-area  {
+	background-color: #002147;
+	padding: 20px 0;
+	color: #ffffff;
+	font-size: 14px;
+	
+}
+/*--- media queries ---*/
+
+/*-----<!--- END OF HOME PAGE
+
+
+------START OF ABOUT US PAGE --->-----*/
+.breadcrumb-section  {
+	background-image: url(images/student-back.png) ;
+	background-size: cover;
+	background-position: center;
+	height:120px;
+	
+}
+
+.marque{
+	color: green;
+	width: 100%;
+	height: 25px;
+	
+}
+.scrollToTop{
+	background-color: #fdc800;
+    border-radius: 50%;
+    bottom: 5px;
+    color: #ffffff;
+    display: block;
+    font-size: 20px;
+    height: 45px;
+    line-height: 45px;
+    position: fixed;
+	text-rendering: auto;
+    right: 0px;
+    text-align: center;
+    text-decoration: none !important;
+    -webkit-transition: all 0.5s cubic-bezier(0, 0, 0, 1) 0s;
+    transition: all 0.5s cubic-bezier(0, 0, 0, 1) 0s;
+    width: 45px;
+    opacity: 1;
+    z-index: 99999;
+}
+
+/*-   STARTING STARTING    NEW THING IN INDEX PAGE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE I HAVE TO REMEMBER THIS--------------------------------------------*/
+/*=====================================================
+    12. NEWS css 
+======================================================*/
+
+.singel-news{}
+.singel-news .news-thum{}
+.singel-news .news-thum img{
+    width: 100%;
+    border-radius: 5px;
+}
+.singel-news .news-cont{}
+.singel-news .news-cont ul li{
+    display: inline-block;
+    margin-right: 25px;
+}
+.singel-news .news-cont ul li:last-child{
+    margin-right: 0;
+}
+
+.singel-news .news-cont ul li a{
+    color: #8a8a8a;
+    font-size: 15px;
+}
+.singel-news .news-cont ul li a i{
+    color: #ffc600;
+    margin-right: 8px;
+}
+.singel-news .news-cont ul li a span{
+    color: #07294d;
+}
+.singel-news .news-cont a{
+    display: block;
+}
+.singel-news .news-cont a h3{
+    font-size: 24px;
+    color: blue;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    -webkit-transition: all 0.4s linear;
+    transition: all 0.4s linear;
+}
+.singel-news .news-cont a:hover h3{
+    color: #ffc600;
+}
+
+.news-list .news-cont h3{
+    font-size: 20px;
+}
+.news-list .news-cont ul li a{
+    font-size: 14px;
+}
+
+
+    /*------------------_________NEW ABOUT PAGE-----------------*/
+	
+	
+.about-event{
+    -webkit-box-shadow: 0px 0px 191px 0px rgba(0,0,0,0.06);
+    box-shadow: 0px 0px 191px 0px rgba(0,0,0,0.06);
+    padding: 5px 70px 50px;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+.about-event .event-title h3{
+    font-size: 36px;
+    color: #182fbb;
+    padding-bottom: 5px;
+	text-transform: uppercase;
+}
+.about-event ul li .singel-event{
+    padding: 20px 0;
+    border-bottom: 1px solid #cecece;
+}
+.about-event ul li:last-child .singel-event{
+    border-bottom: 0;
+}
+
+.about-event ul li .singel-event span{
+    font-size: 14px;
+    color: #8a8a8a;
+    margin-right: 10px;
+}
+.about-event ul li .singel-event span i{
+    color: #ffc600;
+    margin-right: 3px;
+}
+.about-event ul li .singel-event a{
+    display: block;
+}
+.about-event ul li .singel-event a h4{
+    padding-top: 5px;
+    padding-bottom: 10px;
+    color: #000;
+    font-size: 24px;
+    -webkit-transition: all 0.4s linear;
+    transition: all 0.4s linear;
+}
+.about-event ul li .singel-event a:hover h4{
+    color: #ffc600;
+}
+
+
+
+
+/*---- NEW THING IN INDEX PAGE  ENDS HERE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE  ENDS HERE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE  ENDS HERE I HAVE TO REMEMBER THISNEW THING IN INDEX PAGE  ENDS HERE I HAVE TO REMEMBER THIS--*/
+/*---------------------------------------------VERITICAL LINE HERE-------------------------------
+.vl {
+  border-left: 2px solid purple;
+  height: 350px;
+}
+---------------------------------------------VERITICAL LINE ENDS HERE--------------------------*/
+
+
+.course-content {
+    margin-top: 50px;
+    transition: all .35s
+}
+
+.course-content:hover {
+    box-shadow: 0 24px 38px rgba(81,107,117,.21);
+}
+
+.course-thumbnail {
+    width: 100%;
+    margin: 0;
+    object-fit: cover;
+}
+
+.course-thumbnail img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.course-content-wrap {
+    padding: 26px 30px 20px;
+    border: 1px solid #ebebeb;
+    border-top: 0;
+    background: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+.marque{
+	
+}
+.vlb {
+  border-left: 0.5px solid skyblue;
+  height: 600px;
+}
+
+.event-container{
+	max-width: 1000px;
+	margin: 0 auto;
+	padding-top: 0px;
+	margin-top: 0px;
+}
+.event-container h3.year{
+	font-size: 40px;
+	text-align: center;
+	border-bottom: 1px solid #b1b1b1;
+	color: white;
+	background-color: #142b47;
+	border-radius: 8px 8px 8px 8px;
+}
+.event-container .event {
+	box-shadow: 0 4px 16px -8px rgba
+	(0, 0, 0, 0.4);
+	display: flex;
+	border-radius: 8px;
+	margin: 2px;
+}
+.event .event-left {
+	background-color: #142b47;
+	min-width: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #eee;
+	padding: 8px 48px;
+	font-weight: bold;
+	text-align: center;
+	height: 130px;
+}
+.event .event-left .date {
+	font-size: 56px;
+}
+.event .event-left .month {
+	font-size: 30px;
+	font-weight: normal;
+}
+.event .event-right{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 0 24px;
+}
+.event .event-right h3.event-title{
+	font-size: 24px;
+	margin: 24px 0 10px 0;
+	color: #218bbb;
+	text-transform: uppercase;
+}
+
+
+.event .event-right .event-description{
+	font-size: 15px;
+	color: black;
+}
+@media (max-width: 550px){
+	.event{
+		flex-direction: column;
+	}
+	.event .event-left{
+		padding: 0px;
+		border-radius: 8px 8px 0 0;
+		font-size: 20px;
+	}
+	.event .event-left .event-date,
+	.event .event-left .event-month{
+		display: inline-block;
+		font-size: 24px;
+	}
+	.marque{
+	height:20px;
+}
+}
+@media (max-width: 757px){
+	.event{
+		flex-direction: column;
+	}
+	.event .event-left{
+		padding: 0px;
+		border-radius: 8px 8px 0 0;
+		font-size: 20px;
+	}
+	.event .event-left .event-date .date,
+	.event .event-left .event-month .month{
+		display: inline-block;
+		font-size: 24px;
+	}
+	.marque{
+	height:20px;
+}
+}
+ 
+/*---------------------------------------------MEDIA QUERY START HERE-------------------------------*/
+
+@media only screen and (max-width: 1199px) {
+	body {
+	font-size: 12px;
+}
+}
+@media only screen and (max-width: 800px) {
+.carousel-item {
+	max-width:100%;
+	height:70vh;
+	width:100%;
+	background-position:center;
+}
+.carousel-caption{
+	color:white;
+	text-align: left;
+	padding-bottom:30px;
+}
+.carousel-caption h1,h2{
+	font-size: 22px;
+	font-weight: bold;
+	text-shadow: 0px 10px 8px green;
+}
+.covid19{
+	height:180px;
+}
+.navbar-brand {
+	
+	cursor: pointer;
+	padding-bottom:5px;
+	height:100px;
+	width:770px;
+}
+.marque{
+	height:25px;
+}
+}
+@media only screen and (max-width: 750px) {
+.carousel-item {
+	max-width:100%;
+	height:60vh;
+	width:100%;
+	background-position:center;
+}
+.carousel-caption{
+	color:white;
+	text-align: left;
+	padding-bottom:20px;
+}
+.carousel-caption h1,h2,h3{
+	font-size: 18px;
+	font-weight: bold;
+	text-shadow: 0px 10px 18px green;
+}
+.covid19{
+	height:130px;
+}
+img{
+	max-width:100%;
+	height:auto;
+	margin:0 0 10px 0;
+}
+.navbar-brand {
+	
+	cursor: pointer;
+	padding-bottom:5px;
+	height:95px;
+	width:750px;
+}
+.marque{
+	height:25px;
+}
+}
+@media only screen and (max-width: 575px) {
+.carousel-item {
+	max-width:100%;
+	height:50vh;
+	width:100%;
+	background-position:center;
+}
+.carousel-caption{
+	color:white;
+	text-align: left;
+	padding-bottom:15px;
+}
+.carousel-caption h1,h2{
+	font-size: 14px;
+	font-weight: bold;
+	text-shadow: 0px 15px 12px green;
+}
+.navbar h5,h6{
+	font-size: 15px;
+}
+img{
+	max-width:100%;
+	height:auto;
+	margin:0 0 10px 0;
+}
+.navbar-brand {
+	
+	cursor: pointer;
+	padding-bottom:5px;
+	height:90px;
+	width:550px;
+}
+.marque{
+	height:20px;
+}
+ul{
+	list-style:none;
+	position: absolute;
+    border-radius: 10px;
+    padding: 6px 0;
+    background: dark;
+	
+}
+ul li ul li {
+	display:none;
+	text-align: left;
+	content:"\f105";
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:15px;
+	position:static;
+	right:6px;   
+	top:10px;
+	
+}
+
+ul li:hover ul li{
+	display: block;
+	background:#002147;
+	box-shadow: 0 0 2px rgba(0,0,0,.4);
+	color:white;
+	line-height: 30px;
+	opacity:0.7 ;
+
+
+}
+	
+ul li:hover ul li a{
+	display: block;
+	box-shadow: 0 0 2px rgba(0,0,2,.4);
+	color:white;
+	padding:5px;
+	
+	
+}
+ul li ul li a:hover {
+	color:gold;
+	background-color:#002147;
+	
+}
+embed {
+	width: 100%;
+}
+
+}
+/*--- CONTACT US PAGE---*/
+
+
+/*--- p{
+	font-weight:600;  ---*/
+}
+
+
+mawasiliano {
+	
+	font-family: arial black;
+	font-size:100px;
+}
+/*--- ADMISSIONS PAGE---*/
+ 
+ #edbb00;
+ }
+/*--------------------------- ADMISSIONS ends here-----------------------*/
+
+
+
+/*--------------------------------------------------------------------COMPLIATION OF WIDTH---------------------------
+// Extra small devices (portrait phones, less than 576px)
+// No media query for `xs` since this is the default in Bootstrap
+
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) { ... }
+
+// Medium devices (tablets, 768px and up)
+@media (max-width: 768px) { ... }
+.camp{
+	
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) { ... }
+
+// Extra large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) { ... }
+
+
+/*----
+img{
+	max-width:100%;
+	height:auto;
+	margin:0 0 10px 0;
+}
+----*/
+
+-------------------------------------------------------------------------------------*/
